@@ -1,0 +1,31 @@
+# .gitignore for LEANCAT Landing Page
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node modules (if you add npm later)
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
