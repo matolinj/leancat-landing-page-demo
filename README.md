@@ -1,6 +1,6 @@
 # LEANCAT Landing Page
 
-A modern, responsive landing page for LEANCAT s.r.o. - a Czech company specializing in advanced hydrogen technology solutions.
+A modern, responsive landing page for LEANCAT s.r.o. - a Czech company specializing in advanced hydrogen test stations.
 
 ## About LEANCAT
 
